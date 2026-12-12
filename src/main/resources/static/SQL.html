@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>查询</h2>
+<h3>
+    <form action="/SQL/select" method="get">
+        <input name="id" placeholder="输入id">
+        <button type="submit">查询</button>
+    </form>
+</h3>
+
+<h1>                </h1>
+
+<h2>添加数据</h2>
+<h3>
+    <form action="/SQL/insert" method="post">
+        <input name="class_name" placeholder="输入课程名">
+        <input name="type" placeholder="输入请假/旷课">
+        <button type="submit">提交</button>
+    </form>
+</h3>
+
+<h1>               </h1>
+
+<h2>删除</h2>
+<h3>
+    <form action="/SQL/delete" method="post">
+        <input name="id" placeholder="输入id">
+        <button type="submit">提交</button>
+    </form>
+</h3>
+
+<h2>
+    <a href="/SQL/selectAll">查询所有</a>
+</h2>
+</body>
+</html>

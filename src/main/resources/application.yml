@@ -1,0 +1,31 @@
+spring:
+  mvc:
+    static-path-pattern: /static/**
+  datasource:
+    url: jdbc:mysql://localhost:3306/kecheng
+    username: root
+    password: lhy163021
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+    druid:
+      stat-view-servlet:                     #提供页面，用于查询druid数据
+        enabled: true                        #开启监控
+        login-username: Nne                  #监控网页账号
+        login-password: 163021               #监控网页密码
+        reset-enable: false                  #是否可以删除记录
+
+      web-stat-filter:                       #统计web请求数据
+        enabled: true                        #打开统计
+        url-pattern: '/*'                    #统计部分
+        exclusions: '/static/**,/druid/*,/error/*'    #不统计部分
+
+      filters: stat,wall                     #引入stat（sql数据监控），wall（sql防火墙）
+      filter:                                #filters引入的详细配置
+        stat:
+          enabled: true                      #开启监控
+          slow-sql-millis: 1000              #相应时间高于1000ms视作慢查询
+          log-slow-sql: true                 #记录慢查询
+        wall:
+          enabled: true                      #开启防火墙
+
+

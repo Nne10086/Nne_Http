@@ -1,0 +1,2 @@
+MybatisPlusInterceptor:拦截器容器，课放入拦截器
+PaginationInnerInterceptor：分页拦截器,负责改变初始sql，完成分页，统计页数
